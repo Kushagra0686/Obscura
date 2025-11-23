@@ -1,0 +1,6 @@
+streamlit
+pillow
+pycryptodome
+reedsolo
+numpy
+streamlit-webrtc
